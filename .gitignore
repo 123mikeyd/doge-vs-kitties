@@ -1,0 +1,4 @@
+# Generated Godot state and local test artifacts
+.godot/
+__pycache__/
+*.pyc
